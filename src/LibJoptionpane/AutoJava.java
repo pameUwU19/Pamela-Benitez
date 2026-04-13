@@ -20,7 +20,7 @@ public class AutoJava {
            
     }
     void arrancar (){
-        JOptionPane.showMessageDialog(null, "hizo brum brumm....");
+        JOptionPane.showMessageDialog(null, "hizo brum brumm.......");
         
     }
     
